@@ -1,0 +1,11 @@
+<suite name="Suite">
+
+ <test name="Test">
+   <classes>
+     <class name="automationtesting.shopdemo.registration"/>
+     <class name="automationtesting.shopdemo.duplicateemail"/>
+     <class name="automationtesting.shopdemo.invalidemailformat"/>
+   </classes>
+ </test>
+
+</suite>
